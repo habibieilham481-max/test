@@ -1,0 +1,535 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+body.dark-mode .navbar,
+body.dark-mode .project-card,
+body.dark-mode .contact-form input,
+body.dark-mode .contact-form textarea {
+    background-color: #2d2d2d;
+    color: #f0f0f0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4a6cf7;
+    text-decoration: none;
+}
+
+.nav-links a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4a6cf7;
+}
+
+.theme-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #666;
+    transition: color 0.3s;
+}
+
+.theme-btn:hover {
+    color: #4a6cf7;
+}
+
+/* HERO SECTION */
+.hero {
+    padding: 150px 0 100px;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: #ffd166;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn.primary {
+    background-color: #ffd166;
+    color: #333;
+}
+
+.btn.secondary {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.image-placeholder {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.image-placeholder i {
+    font-size: 8rem;
+    margin-bottom: 20px;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 100px 0;
+    background-color: white;
+}
+
+body.dark-mode .about {
+    background-color: #2d2d2d;
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #4a6cf7;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+}
+
+.skills {
+    margin-top: 30px;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 5px;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 0.7rem;
+    color: white;
+    line-height: 10px;
+}
+
+.progress.html {
+    width: 80%;
+    background-color: #4a6cf7;
+}
+
+.progress.css {
+    width: 70%;
+    background-color: #6a11cb;
+}
+
+.progress.js {
+    width: 50%;
+    background-color: #ffd166;
+    color: #333;
+}
+
+.about-facts ul {
+    list-style: none;
+}
+
+.about-facts li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.about-facts i {
+    color: #4a6cf7;
+    margin-right: 10px;
+}
+
+/* PROJECTS SECTION */
+.projects {
+    padding: 100px 0;
+    background-color: #f8f9fa;
+}
+
+body.dark-mode .projects {
+    background-color: #1a1a1a;
+}
+
+.projects h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #4a6cf7;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.project-icon {
+    font-size: 3rem;
+    color: #4a6cf7;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 20px;
+    background-color: #4a6cf7;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.project-link:hover {
+    background-color: #3a5ce5;
+}
+
+.coming-soon {
+    background-color: #666;
+    cursor: not-allowed;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 100px 0;
+    background-color: white;
+}
+
+body.dark-mode .contact {
+    background-color: #2d2d2d;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #4a6cf7;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #4a6cf7;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+body.dark-mode .social-link {
+    background-color: #3a3a3a;
+    color: #f0f0f0;
+}
+
+.social-link:hover {
+    background-color: #e0e0e0;
+}
+
+body.dark-mode .social-link:hover {
+    background-color: #4a4a4a;
+}
+
+.contact-tip {
+    background-color: #e8f4ff;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #4a6cf7;
+}
+
+body.dark-mode .contact-tip {
+    background-color: #2a3a4a;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+body.dark-mode .footer {
+    background-color: #111;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.footer-info {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .about-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
+
+/* === FOTO PROFIL STYLE === */
+.image-placeholder {
+    overflow: hidden; /* Biar foto gak keluar kotak */
+    border: 5px solid white; /* Bingkai putih */
+}
+
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Biar foto proporsional */
+    display: block; /* Hapus space bawah */
+}
+
+/* Sembunyikan icon & text lama */
+.image-placeholder i,
+.image-placeholder p {
+    display: none !important;
+}
+
+/* === FOTO PROFIL FIX === */
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.image-placeholder {
+    width: 300px !important;
+    height: 300px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    border: 5px solid white !important;
+    margin: 0 auto !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3) !important;
+}
+
+.image-placeholder img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* Hilangkan background biru transparan */
+.image-placeholder {
+    background: none !important;
+}
+
+/* Sembunyikan icon & teks lama */
+.image-placeholder i,
+.image-placeholder p {
+    display: none !important;
+}
+
+/* ===== PROFILE PHOTO STYLE ===== */
+.profile-photo-container {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 5px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.profile-photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.profile-photo-container img:hover {
+    transform: scale(1.05);
+}

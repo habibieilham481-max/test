@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Ilham Ramdan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">PortfolioKu</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang</a>
+                <a href="#projects">Proyek</a>
+                <a href="#contact">Kontak</a>
+            </div>
+            <button id="theme-toggle" class="theme-btn">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Halo, Saya <span class="highlight">ILHAM RAMDAN</span></h1>
+                <p>Web Developer Pemula yang sedang belajar coding dengan AI</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">Lihat Proyek Saya</a>
+                    <a href="#contact" class="btn secondary">Hubungi Saya</a>
+                </div>
+            </div>
+            
+            <!-- HERO IMAGE -->
+            <div class="hero-image">
+                <div class="image-placeholder" style="width: 300px; height: 300px; border-radius: 50%; overflow: hidden; border: 5px solid white; margin: 0 auto; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                    <img src="images/habibie.jpg" alt="Foto Ilham Ramdan" 
+                         style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Tentang Saya</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Saya baru memulai perjalanan coding dengan bantuan AI. Berikut progress saya:</p>
+                    
+                    <div class="skills">
+                        <div class="skill">
+                            <span>HTML</span>
+                            <div class="progress-bar">
+                                <div class="progress html">80%</div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span>CSS</span>
+                            <div class="progress-bar">
+                                <div class="progress css">70%</div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span>JavaScript</span>
+                            <div class="progress-bar">
+                                <div class="progress js">50%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-facts">
+                    <h3>Fakta Singkat:</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Sudah bisa setup XAMPP</li>
+                        <li><i class="fas fa-check-circle"></i> Bisa buat website statis</li>
+                        <li><i class="fas fa-check-circle"></i> Bisa modifikasi kode</li>
+                        <li><i class="fas fa-check-circle"></i> Sedang belajar JavaScript</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Proyek Saya</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Website Pertama</h3>
+                    <p>Website statis pertama yang berhasil saya jalankan di localhost dengan XAMPP</p>
+                    <a href="http://localhost/belajar-pertama/" target="_blank" class="project-link">Lihat Demo</a>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Kalkulator</h3>
+                    <p>Kalkulator sederhana dengan JavaScript (dalam pengerjaan)</p>
+                    <button class="project-link coming-soon">Coming Soon</button>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>To-Do List</h3>
+                    <p>Aplikasi untuk mencatat tugas harian (dalam perencanaan)</p>
+                    <button class="project-link coming-soon">Coming Soon</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Saya</h2>
+            <div class="contact-content">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Masukkan email Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Kirim Pesan</button>
+                </form>
+                
+                <div class="contact-info">
+                    <h3>Atau hubungi via:</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-link"><i class="fas fa-envelope"></i> Email</a>
+                    </div>
+                    
+                    <div class="contact-tip">
+                        <h4>💡 Tips Belajar Coding:</h4>
+                        <p>"Mulai dari yang kecil, konsisten setiap hari, dan jangan takut untuk mencoba dan gagal!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>Dibuat dengan <i class="fas fa-heart"></i> menggunakan HTML, CSS, dan JavaScript</p>
+            <p class="footer-info">
+                <span id="visit-count">Pengunjung: 1</span> | 
+                <span id="current-date">Tanggal: </span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
